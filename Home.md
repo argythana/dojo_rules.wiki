@@ -4,3 +4,4 @@ In this wiki we'll provide you with information you can use to create your own d
 All members should read the rules
 
 https://github.com/deadlyvipers
+[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
